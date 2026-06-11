@@ -23,4 +23,4 @@ format:
 	clang-format -i $(PWD)/lib/inc/*.h
 	clang-format -i $(PWD)/inc/*.h
 
-.PHONY: all clean load unload format
+.PHONY: all clean load unload format check

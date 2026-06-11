@@ -4,7 +4,7 @@
     KernalStack/
     ├── Makefile             # запуск сборки (прокси в дерево ядра)
     ├── Kbuild               # состав модуля (список объектников, флаги)
-    ├── build                # файлы сборки, файл модуля
+    ├── build/               # файлы сборки, файл модуля
     ├── inc/
     │   └── kernel_stack.h   # имя, коды возврата, объявления sysfs
     ├── src/
@@ -17,9 +17,13 @@
             ├── stack.h
             └── stack_ops.h
 
-## Сборка
-    make                 # -> kernel_stack.ko
-    make clean
+## Цели make
+    make                 # сборка в -> build/kernel_stack.ko
+    make clean           # очистка файлов сборки
+    make load            # загрузка модуля в ядро
+    make unload          # выгрузка модуля из ядра
+    make check           # запуск скрипта тестирования модуля
+    make format          # запуск форматирования иходного кода
 
 ## Проверка
 
